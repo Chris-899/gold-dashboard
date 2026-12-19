@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T22:40:00+00:00",
-  "last_successful_refresh_at": "2026-12-18T22:40:00+00:00",
+  "generated_at": "2026-12-19T01:56:00+00:00",
+  "last_successful_refresh_at": "2026-12-19T01:56:00+00:00",
   "fundamental_bias": {
-    "bullish_pct": 49,
-    "bearish_pct": 51,
-    "direction": "Neutral",
+    "bullish_pct": 42,
+    "bearish_pct": 58,
+    "direction": "Bearish",
     "method": "Rules-based 30-minute snapshot, refreshed every 30 minutes. Fundamental score uses 24-hour DXY move inverted (40%), WTI move as an inflation-pressure proxy (35%), and up to 25% from keyword-scored news headlines; market returns are capped at +/-2%. If no headline is directionally scored, its weight is omitted and market weights are rescaled. Gold price is separate confirmation. Scores are model outputs, not probabilities or predictions.",
-    "summary": "The rules-based fundamental backdrop is mixed for gold (49% model score). USD direction and oil/inflation context: 1 of 2 factors support gold; 1 factor weighs against it. Recent headline tone is bearish across 5 keyword-scored reports. WTI crude oil is the largest current influence (+4.5 score points). Gold's 24-hour move is shown separately as price confirmation, not counted as a fundamental input.",
+    "summary": "The rules-based fundamental backdrop leans bearish for gold (42% model score). USD direction and oil/inflation context: 1 of 2 factors support gold; 1 factor weighs against it. Recent headline tone is bearish across 6 keyword-scored reports. Recent news headlines is the largest current influence (-9.4 score points). Gold's 24-hour move is shown separately as price confirmation, not counted as a fundamental input.",
     "drivers": [
       {
         "key": "DXY",
@@ -47,8 +47,8 @@
         "weight_pct": 25,
         "change_pct_24h": null,
         "change_pct_5d": null,
-        "trend_label": "bearish tone across 5 scored headlines",
-        "impact_pct_points": -1.9,
+        "trend_label": "bearish tone across 6 scored headlines",
+        "impact_pct_points": -9.4,
         "direction": "Bearish",
         "explanation": "Keyword-tagged recent headlines; read the linked source stories for context"
       }
@@ -64,22 +64,164 @@
   },
   "news": {
     "provider": "Google News RSS",
-    "queried_at": "2026-12-18T22:39:58+00:00",
-    "status": "available",
+    "queried_at": "2026-12-19T01:55:58+00:00",
+    "status": "partial",
     "headline_count": 20,
-    "matched_count": 5,
-    "scored_count": 5,
-    "bias_score": -0.15,
+    "matched_count": 6,
+    "scored_count": 6,
+    "bias_score": -0.75,
     "bias_direction": "Bearish",
-    "summary": "Reviewed 20 recent headlines; 5 matched the published directional keyword rules. Their overall news tilt is bearish.",
+    "summary": "Retrieved 20 recent headlines, but 2 of 4 news searches failed. The news tilt is bearish from 6 headlines matching the published keyword rules.",
     "limitations": "Free RSS headline search; only headlines with a publication time in the last 24 hours and a matching keyword rule affect the score. Tags are a heuristic, not full-article or human interpretation; headlines can be duplicated, delayed, incomplete, or misleading.",
-    "failed_search_count": 0,
+    "failed_search_count": 2,
     "headlines": [
       {
-        "title": "Gold (XAU/USD) Price Forecast: Support Holds as Bullish Reversal Signals Emerge - FXEmpire",
+        "title": "traders are wagering that the 10-year Treasury yield will fall below 4% within a little over a month! - 富途牛牛",
+        "source": "富途牛牛",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmNTR1RkcVpCaURLR3NKTlhWVjZ0Q2FfQ3g2c3lWMlBma0YtVnF3ZjhmMGVucDhmak1xMkZsQlp1VHB2ZWZ5MTFHSVRtMGNxaVg5ODRZendmM0E2Q3Vqc0JZNnhLLUlYU0NTcmtEdE84anIxUHgtMG5CTlUxc2xvRjdLWHA2SnhaTk04TjdiRTdaTFJYaFdoaE5LU0hyTzRxX1RjcTNub0Rrdw?oc=5",
+        "published_at": "2026-12-19T01:41:28+00:00",
+        "score": 0.0,
+        "topics": [],
+        "direction": "Mixed / unscored",
+        "score_status": "unscored by keyword rules",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Hot PPI, higher Fed rates? Why a $5 change in a store’s margin matters - CEO Economy",
+        "source": "CEO Economy",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZRVdBN3k4Unp1Y1JFcFZhd0ltbHhCZWRYS0VBaFBBOGxnN0Z1RURSRFozbzR5Y0xpWDJxY0pmTjE3VmtwaWFxMGlTOXdRZTdxQVhPd2pqRVRWenNhYkdIRmpFV0x4aHUtYmE0U2hFUFBTUEQteERTOUhB?oc=5",
+        "published_at": "2026-12-19T01:31:23+00:00",
+        "score": 0.0,
+        "topics": [],
+        "direction": "Mixed / unscored",
+        "score_status": "unscored by keyword rules",
+        "in_scoring_window": true
+      },
+      {
+        "title": "U.S. Treasury yields surged as stocks and oil r... - Pluang",
+        "source": "Pluang",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa29iWGJvdXNtRW9MbC15S1NodnZPbmhiYlhhODNCWWRGdHlVSGFFQjAwYlFEVFNKelhjcWR6TFFHZjBYMjl5R05YWjljV2w2MlBUS2hQc0RNWEM3Yjg2Z0NVMHUzaGt4dWc0Q0JqVGt2bVlYWkxITmhRRTJOMEtlNENQdVh4cTZqODhXTm9EYw?oc=5",
+        "published_at": "2026-12-19T01:14:55+00:00",
+        "score": -0.75,
+        "topics": [
+          "Hawkish rates"
+        ],
+        "direction": "Bearish",
+        "score_status": "included in score",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Wall Street surges as yields creep towards 5 per cent - Daily Voice Of Asia",
+        "source": "Daily Voice Of Asia",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUlOSmVTTzl0dWRNUUFfX1ZYa0NMZ2tLV3o4TU9EbDJSSVZuU0R2bkZTaFVtTENhUzdvNnlocEZtQUJSbGNvc1VCb3BnNDRHb185VHdvRGF1V0RPaHVqdGJRQjI1eDdobURvNHBtMnFVTk5IUEhxZVhNQWdUV1loNkV0YlYxMXNCdEo4aHlpSkc?oc=5",
+        "published_at": "2026-12-19T00:37:31+00:00",
+        "score": 0.0,
+        "topics": [],
+        "direction": "Mixed / unscored",
+        "score_status": "unscored by keyword rules",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Treasuries Slide as AI Rebound Lifts Stocks; Dollar Rises for Eighth Straight Week - BigGo Finance",
+        "source": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Oejc5ZldudFd4NGJEUUp1TGhKZjlJR0dKYmZCdjNKZkRWc19FbHhXMzlCYTVNNGhhdVl1OTBzc2pXc2hraVQwNUpqdG1OREtSTjl2UjExTG5lRzhvS1hsWkhkVE1wdnoycVpRZkprSVZYTEhOeXc?oc=5",
+        "published_at": "2026-12-19T00:35:00+00:00",
+        "score": -0.75,
+        "topics": [
+          "USD strength"
+        ],
+        "direction": "Bearish",
+        "score_status": "included in score",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Indonesian Rupiah Strengthens to 18,413 per US Dollar: Here’s Why - Aktualita.co",
+        "source": "Aktualita.co",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKR1JOZGw1QUdaSkczZElodWMtUEI3WGZmTl9adVJPblkza2o3QXRSbGhnejl3azhyMjB5RkZkLWpMUE1CU1ZLMnk2bHRCd0l6MWxfVGhNdnlDcVVWRWlrX2pXQTQ5NGpPM05IRG5NUGsyNkp6bFFsUw?oc=5",
+        "published_at": "2026-12-19T00:13:26+00:00",
+        "score": 0.0,
+        "topics": [],
+        "direction": "Mixed / unscored",
+        "score_status": "unscored by keyword rules",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Spot gold falls 1% on Dec 18 as dollar and bond yields rise - Nation Thailand",
+        "source": "Nation Thailand",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YeWljclN4U2REMHBDTHkxR1RoaWtuazNpMGZpVGJYRjRmWFVmb1pXUUQtVWdaRklIVEJsZU81aERrajNZcnQ1dnF0TW91T0JnS2dnbFVTdnZadThJQ09SUzdqR19IN0ptZGstZXJZRExGcTRpRnc?oc=5",
+        "published_at": "2026-12-19T00:02:00+00:00",
+        "score": -0.75,
+        "topics": [
+          "Hawkish rates"
+        ],
+        "direction": "Bearish",
+        "score_status": "included in score",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Dollar Bulls Defend a Breakout. Can Gold Hold Support? - FXEmpire",
         "source": "FXEmpire",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTJWNGZTWld1ZlZBZnY5X1h0dkktUV9aU1BRZTVtR0hJWFh0QmYzdXlwNDUzOGx5aGp6bG1JSUZBY1ItazdSQ2dGQ3JzQmlzY3BXRnhBQThsSlpOb0JfakVQb0ZDVHZkeDY3XzV2LVZJaldYa25tWDBReU04VjFRR195Nmg0cE5YUHptMmZoNDQwSjd1cFpfT3JsQm82Wng3d2dZWUUwOVRQbTNYYkRvX3JpZk9JcGNlUllxZXMwV0VWUUlHQ2c?oc=5",
-        "published_at": "2026-12-18T22:23:35+00:00",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbWF5VEJvT2d0eDdkSjV2NmhGRUVUSEhkSGZPemNGNW5ZdTBRRS11ZWhNdmxPX3NUUVBYVENwUUJnZXRmeWE1dkVSZTJQTmJJTU9FUV9EU0FueFdsejlIME9mUEtkM2JBanR0N2c5SE51V3k0MWhXN3l1czh0X3RFVE9rcWlsaVZ0YW1HUjk5UnFKSmYwU0hGTkVNYkExZlJacTZjaWd3?oc=5",
+        "published_at": "2026-12-18T23:54:29+00:00",
+        "score": 0.0,
+        "topics": [],
+        "direction": "Mixed / unscored",
+        "score_status": "unscored by keyword rules",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Today's USD exchange rate (December 19): The US dollar is heading towards its longest winning streak since 2023. - Vietnam.vn",
+        "source": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOE5UOFBoMDVQUVM4N2VnRG02VTViUi1fREpONkFneTY0Vl9CVWhYdWJ0NzdhZDN1SjJmekxkdmFkc3BBZE5OS1VSUnZVeHBEQmNWaDVKN2lSZVBEQmI4Nk05b1ZyNlhGa0ZfdllZNmZLVHB0ckJtenZ6eUtnR2lob0dranFVNjZfQU1kbGdYVkpJSEZqeUxpVGxEa1ZHSl8xYjFiN2lMc2YzZWtR?oc=5",
+        "published_at": "2026-12-18T23:53:13+00:00",
+        "score": 0.0,
+        "topics": [],
+        "direction": "Mixed / unscored",
+        "score_status": "unscored by keyword rules",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Bonds Offer A Real Income Buffer Even If The Fed Keeps Hiking, UBS Says - Foreign Policy Journal",
+        "source": "Foreign Policy Journal",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSm1RU0lJTThaLVhJSWhZX0xiX2hYNkhYVjRPUGlnMlN5S05aRWM0QnN3Nm5qaDVoYjJrTmJmb0kwSnFqSzd0WlNTWHluZ3dFWU9rX3lNOUNpempQZlpMbmE5cTZPaVd6dG9teE5oMEd6NjJna1dKcFFNTE9wZ0FsQ1NPTDlFcXFYTjRDdWVKTFRRc24yaXhyVWtoakJWVldoYjd1dnR6VFQ4RFNZNFdwbTBOR2FjeEJPYnpZ?oc=5",
+        "published_at": "2026-12-18T23:44:00+00:00",
+        "score": 0.0,
+        "topics": [],
+        "direction": "Mixed / unscored",
+        "score_status": "unscored by keyword rules",
+        "in_scoring_window": true
+      },
+      {
+        "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "FXEmpire",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYVVBUlQ3UnhBVmFaM1dQQUtzeWlURUtSaFg0Wm9YVVduZU1ZelFLS2VoT195QjUzcERuS1FjZGsySEVmWFMxTWdKME5vWFJ3RzRULTQzN21MUXBRaEF1VHFvMTZlTnR6QnlNZUY2ckxZNHpFd0N3RmpBVGFWWFYydmFyZWNPWUxGb0YwMFdtbTJQQi0za3RHam1VSGRoR1hpOEVWYTRUZElRSlh2SloxZ0RVVERIWjhXdWJDQ0NhbG0xTUdhLTk1ZmZSaldNUHhFMDg0Z2l4OEhvUQ?oc=5",
+        "published_at": "2026-12-18T23:19:07+00:00",
+        "score": -0.75,
+        "topics": [
+          "USD strength"
+        ],
+        "direction": "Bearish",
+        "score_status": "included in score",
+        "in_scoring_window": true
+      },
+      {
+        "title": "CBO projects jobless growth, higher inflation and Fed rate hikes in 2027 - Crypto Briefing",
+        "source": "Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtcWF6RTVhVWxyVEZQdFdxcG4tVGdER0kyQkdxYWtQZnBldTFXZmwwbEFjSFo3ZS1pSklhM0pkSEJpMTNMa0ZLT1VrZC1ucnlTbnhVdEd2Q1RId3dQZlg1Z1E4YkIzTThuNi1uUi1sRGZadER5bkVHNjNlaw?oc=5",
+        "published_at": "2026-12-18T23:12:13+00:00",
+        "score": -0.75,
+        "topics": [
+          "Hawkish rates"
+        ],
+        "direction": "Bearish",
+        "score_status": "included in score",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Bond Traders Loaded Up On A Big Bet For Lower Yields - Finimize",
+        "source": "Finimize",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbldrcE0xX0xDVzgyYWdKT0JiX1JvemQ5cDZ1amhhTjI1dzRHNmdjQW1LaUdyRlN5ZGN4Y3pxTVpSVUV1UzVBZmtuaVl5dkdtTXN0QkdXMmtfbFhtV0t3b2NHQkQ1UkdTUlNBMFdYdERtVFJfZHB1Z0ZPaHdyUGszOVdDaG12T0F4?oc=5",
+        "published_at": "2026-12-18T23:01:29+00:00",
         "score": 0.0,
         "topics": [],
         "direction": "Mixed / unscored",
@@ -90,7 +232,42 @@
         "title": "Gold falls 1.63% to $3,673.60 as dollar index climbs 0.38% in Friday trading - CEO Economy",
         "source": "CEO Economy",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41S0RmMG5qcHNIa0tUT3AxYnYzLTFTbDFyeDZkVmJMU2xJYzRYX1dKS0lnVEhnUUVjbTBRTEtVSkRxby1yTVRIZDVzb2tEMHhnbFVPWmRLeFltaWVpVHZaR1djcEo?oc=5",
-        "published_at": "2026-12-18T22:22:43+00:00",
+        "published_at": "2026-12-18T22:45:00+00:00",
+        "score": 0.0,
+        "topics": [],
+        "direction": "Mixed / unscored",
+        "score_status": "unscored by keyword rules",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report - Kitco",
+        "source": "Kitco",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTVOVXhwbklPYmt4akg4eE15Q0R3bGk4amJyNVRibkJsVHExLXhwbWloRTk5aDBuVEEySldKb09Ya0s5aWQxcFo3VWNWN0RiMGttOS0zcEwza0VpN05FS0JSNXhrbHV0ay1zemU1cXRvVVpUMFd0NlhJVnhSbFN2eC1RS0loQTdHQWFlMDVGSnFtUkRRVmt0aFQ4VU1tSzhNblp3ekQ3bzhocE8zSXh3MlA5R2dkUzA?oc=5",
+        "published_at": "2026-12-18T22:36:19+00:00",
+        "score": -0.75,
+        "topics": [
+          "USD strength"
+        ],
+        "direction": "Bearish",
+        "score_status": "included in score",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Bank of Japan Hikes Rates, Yet Yen Falls; US Stocks Rise for Third Day as Long-Term Yields Near 5% and Dollar Strength Persists - BigGo Finance",
+        "source": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JeDdTTGN5T2tZV0Voc09xb3Jqbmt3MS1UMFptSDlFazdZQWk4QV80dkJ6T0F4SFZWNjl5NlVwdTdwYVRCNkg4Y3E4bzg4dWI2NHdVVF8tMy1tVldnelhfS211QUpDQVUtb0ZkX3hzVDY4bW1NVkE?oc=5",
+        "published_at": "2026-12-18T22:35:00+00:00",
+        "score": 0.0,
+        "topics": [],
+        "direction": "Mixed / unscored",
+        "score_status": "unscored by keyword rules",
+        "in_scoring_window": true
+      },
+      {
+        "title": "Fed President John Williams Signals Higher Rates as AI Spending Fuels Inflation - FF News",
+        "source": "FF News",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdTNBSEZjOUU5VkEtN0sxV3V6eFJrQUhtWFkxaF9vZmkwS1F6SERGYWJwaGVUX3loU20tbF80TVNOTk9BcC1xRW9CcEtBbDMySV9IYjE4dFg3aU1vUmlMaU1EREttYk1UaGRWT2tTQnJNd182R3VKSVln?oc=5",
+        "published_at": "2026-12-18T22:22:57+00:00",
         "score": 0.0,
         "topics": [],
         "direction": "Mixed / unscored",
@@ -120,185 +297,10 @@
         "in_scoring_window": true
       },
       {
-        "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds - FXEmpire",
-        "source": "FXEmpire",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa19jNEFIZ1dDZVoyWEt1Mm1kRjlkaVVDUmR3THZ1M2VsaTVVMXBRaXpsTVg3U3A1S1l1TkNVbTZVOXk1RzRQSUlycUhNcDdmbS0wWDduTGU5Q1gwTDk0elBZRTc4czQzT2ZjbEpfQmIyQU5kM1hxNFpFZmFCMVVqVzZxUkk3X1lXcnVYdFVkUnFZZExCMHRQUHpJR0pqZkxkektXVlR1WEVpcEdpNjFoT3lWVzBjejBJcUNRWWJR?oc=5",
-        "published_at": "2026-12-18T22:05:40+00:00",
-        "score": -0.75,
-        "topics": [
-          "USD strength"
-        ],
-        "direction": "Bearish",
-        "score_status": "included in score",
-        "in_scoring_window": true
-      },
-      {
-        "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient - Nasdaq",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnBwM281cU5GT0ljSmZ4NzFSVXdMSGh3Q3dVWG1fTVkxQjRlRUwtNm93eGJXTFZFd0RiT3p2cGZ6aVhmeUhuNDE0dng4UkdIeXNVamhEYld5TE1Pam5JNHVhbWpIdXJxR0E5dTUzVEdBaGtZMjNtQlEzYV9tSmJldm9WczNNNW1JeTlxMGxHVmRhQQ?oc=5",
-        "published_at": "2026-12-18T22:03:00+00:00",
-        "score": 0.0,
-        "topics": [],
-        "direction": "Mixed / unscored",
-        "score_status": "unscored by keyword rules",
-        "in_scoring_window": true
-      },
-      {
-        "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "FXEmpire",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYVVBUlQ3UnhBVmFaM1dQQUtzeWlURUtSaFg0Wm9YVVduZU1ZelFLS2VoT195QjUzcERuS1FjZGsySEVmWFMxTWdKME5vWFJ3RzRULTQzN21MUXBRaEF1VHFvMTZlTnR6QnlNZUY2ckxZNHpFd0N3RmpBVGFWWFYydmFyZWNPWUxGb0YwMFdtbTJQQi0za3RHam1VSGRoR1hpOEVWYTRUZElRSlh2SloxZ0RVVERIWjhXdWJDQ0NhbG0xTUdhLTk1ZmZSaldNUHhFMDg0Z2l4OEhvUQ?oc=5",
-        "published_at": "2026-12-18T21:43:25+00:00",
-        "score": -0.75,
-        "topics": [
-          "USD strength"
-        ],
-        "direction": "Bearish",
-        "score_status": "included in score",
-        "in_scoring_window": true
-      },
-      {
-        "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Tests New Highs As Iran Attacks Tankers - FXEmpire",
-        "source": "FXEmpire",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkNhYUJVSFFjVHhKSEc4VjAxaFdYVEZDaE9LUFE2OVBVLXR4Smt2TlZVM0JNT1p0VmN6SE9nME4tQXA3cXNoNW14X29QVDRnby1GelF1TmZkQ1NNZUJiZEZSR2NYdmM3Z1VOcl9kRGVXenROVGwyRVFBTnp3U2g1TW1oS2Flbl84RmpCMERqZW5zR2xSYkxfdDFaZlZmbWxwX05iWkNfc0FiaUd4dXd4QjZkb2U5NmJQZEptNFBBUzBrS280eU15STFfZEk2OHM?oc=5",
-        "published_at": "2026-12-18T21:43:25+00:00",
-        "score": 0.0,
-        "topics": [],
-        "direction": "Mixed / unscored",
-        "score_status": "unscored by keyword rules",
-        "in_scoring_window": true
-      },
-      {
-        "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall - WSJ",
-        "source": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXZyY1k5YnZLQkNYX0dsU0hkbTg4amlWQTFGbWtrSm1SeTlKbzF2T2FvNThHVFk1RVZOb045ZC16RFkxVGd4UmswaDcxQUZYdHliQUtQenRGYzU0SXQzX1dQN1phSUtwallSVHV2Y2NCQlplVlB5VVdHeTJ0ZUtwX0p0N3kteW5VRXMzS0gtZnZsanlqMV9rTllwMVBBeFNjVG1mRUY4VG9ucTA?oc=5",
-        "published_at": "2026-12-18T21:34:00+00:00",
-        "score": 0.75,
-        "topics": [
-          "Dovish rates"
-        ],
-        "direction": "Bullish",
-        "score_status": "included in score",
-        "in_scoring_window": true
-      },
-      {
-        "title": "Gold’s resilience faces another test as U.S. dollar hits 21-month high - Kitco",
-        "source": "Kitco",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGFJOVpFck5NU2VhWEZLTkxpRVVlTV9fZG5GZnRoYnM4cEh4Qk5qYzF2MENsVmlsZG9pRDZMT0ZWUC1jbU1EZjQtVFZYeUlDSzNPUWN3bnNZYkwtVy1nenFiZ3liajkyWHpRSjhCaUp0eEpRR1pZYkZOc1F3X3h2RXd0eGNZNjdGX0x4SjlaUW1yRWl2enl5cG9zRzlsUzlrYW9fNk5EcTQ3LVJMSHZ3?oc=5",
-        "published_at": "2026-12-18T21:23:05+00:00",
-        "score": 0.0,
-        "topics": [],
-        "direction": "Mixed / unscored",
-        "score_status": "unscored by keyword rules",
-        "in_scoring_window": true
-      },
-      {
-        "title": "Goldman Sachs warns 2027 oil prices face a stubborn $7 gap - TheStreet",
-        "source": "TheStreet",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTmhHUVc5ckhLNGVvX0VRdUw2RkFmUEZqWkR5MUZ3MHA4N1pjTEZJb044WkpiMUFKYV9DM0t0LURvdTc5T2ZnNllrVUFEdjFJSXp5WVdBOTRhb3UxdEl5TllaUW45WkxrdDFjd19JaGdSU1ZXY1gtNl9Zc0FaaUFkM04xWDhVUjZ6S1AxemVRSDUwajQ?oc=5",
-        "published_at": "2026-12-18T21:17:00+00:00",
-        "score": 0.0,
-        "topics": [],
-        "direction": "Mixed / unscored",
-        "score_status": "unscored by keyword rules",
-        "in_scoring_window": true
-      },
-      {
         "title": "Treasury Yields Snapshot: December 18, 2026 - Advisor Perspectives",
         "source": "Advisor Perspectives",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWXFsSVJ2YWJ5MGx5S3Q5SEVXMDRnbFV3QWdjMFJucXFzVXdkY291amdaSDZCc1d5VmZHeG12ZktFOFlIYmxNTk80YlA2Vk9XSVc5LVpuWGU0ZGxidWdhRTF6WnR3MzBHd01nY2t6MGxrdFQ2a1BkYW5jSm9iUFZuS3dzRXY5OFBUZkRWcDA3cER5LW14OVpTcHRreVdDNl9aSkhUZWhsVkZtaUdFVWt6MEtMV2NWYTQ?oc=5",
-        "published_at": "2026-12-18T21:08:12+00:00",
-        "score": 0.0,
-        "topics": [],
-        "direction": "Mixed / unscored",
-        "score_status": "unscored by keyword rules",
-        "in_scoring_window": true
-      },
-      {
-        "title": "CBO sees higher inflation, more rate hikes and almost jobless growth in 2027 - Fortune",
-        "source": "Fortune",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTZKRzZtWEx6SERjY2JaQzhCWjU0V1NiNk1YdDZGbnljWElyZ3FYM09hWDg1MS02RW9tWlhzSUdCVjVqRks4YkJvcEpXRmZFUzhaTHA4SzFDNlh2RkZPcUl1bXZHMnIwUGlHOHdMck1MdHhSeXl6TW5PZmphcENYNnM4N0VrLWdvS2VSZmhUUkFNU3pJWWE3eGV1cw?oc=5",
-        "published_at": "2026-12-18T21:07:00+00:00",
-        "score": -0.75,
-        "topics": [
-          "Hawkish rates"
-        ],
-        "direction": "Bearish",
-        "score_status": "included in score",
-        "in_scoring_window": true
-      },
-      {
-        "title": "Gold Price Today on December 18, 2026 - USA Today",
-        "source": "USA Today",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYm5sbi15Y1VhT3ppZmlXaVFaMkx1WnhRS1lmWEoycV9sZGdtQVE2bWRnZkFzNUcyLWF2N19DWTJrQjliWXJFTkJmRHU0dGNhQ3NyQndBRkVFSHNRcXJTREZwZm5TNWJyRHliN3R0ZTVscWczTUNhT2ZVZXhydnBHOGUxLVpNeE5JVHQxVHMzQnp2T3NKcVlFWWM2dF9yVmFobm1v?oc=5",
-        "published_at": "2026-12-18T21:04:00+00:00",
-        "score": 0.0,
-        "topics": [],
-        "direction": "Mixed / unscored",
-        "score_status": "unscored by keyword rules",
-        "in_scoring_window": true
-      },
-      {
-        "title": "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns – WTI Closes at $81.25, Brent at $90.01 - EnergyNow.com",
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ1FuUzZ4VW1xMng4VXZpSDk3Z0NRdWNtVTdBLXB0R3lROGxsc0lEc2haTk5sTHZYUmVMckJqcm5fTE11dmlCd1FZVzZkNUxNRmE4OFJrQnV1U2lRNkVLR2djcjVaTS1CREF2RHpzZXVueHpUWkZvRVBETzZrN2l2b0dURDlRSEtjMXhrUk5nTkM4dWtLbFZmWk5JclBRRHBvdXNWOWJUXzVPbVlMVVo2ZllQYW03OFRvd0R1Vm9BbG5yaUk0UnpFaVFlbDhpUmhULUZOd3Y5Qks4LWxKVmtYUDZFUkhwOEI2RjZXVnlWWQ?oc=5",
-        "published_at": "2026-12-18T21:04:00+00:00",
-        "score": 0.0,
-        "topics": [],
-        "direction": "Mixed / unscored",
-        "score_status": "unscored by keyword rules",
-        "in_scoring_window": true
-      },
-      {
-        "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% - Bloomberg.com",
-        "source": "Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0xmTzIxSzMtZnM5cENBcEpyWmhIN1lNQllLRWlJSFN5X0hSQzZWdG43YUJuX0lsb0ZIazl1OHhSMmRCRVdqQTJjTkhwVEhfVW8xVnpqVVhCdWFJd0JybTZ4YnVKM3F0bWhQbFBkSmppSlJ4LWhjb1UtU0xwaTRHZ2podG4tRWhJem1QcGNseTdrLTZkOUpRdTFUX2JOZmF6VHUyQWtOUnFfa3VSNE5sTFhRZHU?oc=5",
-        "published_at": "2026-12-18T20:47:14+00:00",
-        "score": 0.75,
-        "topics": [
-          "Dovish rates"
-        ],
-        "direction": "Bullish",
-        "score_status": "included in score",
-        "in_scoring_window": true
-      },
-      {
-        "title": "Two More Fed Hikes in 2027? Bond ETFs Reveal Where Investors Are Placing Their Bets - Benzinga",
-        "source": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd25iRUNIZkt0TjdIdVVqZzhnUGwzMU9zRER2dnRfMXpaTHd2dWNtUnljZ1ZCc3NWM0hwTjR3LXRubzBvWWpELXBYUjVWS1d6azJ1TlhQSkJTNEFlQV9jNFZHNC11STVzbXhMWG5adzBjV3QyMHJqTThjaVhkaFNISWhOdTExdVdHYlo5WXpNQ3Z0QnFfajlOMEc0Y2NFaUJkYkU3eDNvd3dKWEFrZmFUTkdsUlRQZU94bWF6aFJDb2RlRFR3VVNLd2VxV3RGQQ?oc=5",
-        "published_at": "2026-12-18T20:46:51+00:00",
-        "score": 0.0,
-        "topics": [],
-        "direction": "Mixed / unscored",
-        "score_status": "unscored by keyword rules",
-        "in_scoring_window": true
-      },
-      {
-        "title": "Dollar Near-Mania Hits Gold - TalkMarkets - Howl.link",
-        "source": "Howl.link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5iY2N3RmxfQTYwdmNvR3NjNVhua19YcGY0STh6U3NHMHdpbUxkMXM1aWhyTXl0MGxUREpn?oc=5",
-        "published_at": "2026-12-18T20:37:00+00:00",
-        "score": 0.0,
-        "topics": [],
-        "direction": "Mixed / unscored",
-        "score_status": "unscored by keyword rules",
-        "in_scoring_window": true
-      },
-      {
-        "title": "Brent Crude Oil Price Falls Below $91 Today; 5 Factors Keeping Global Oil Prices Under Pressure - Kotak Neo",
-        "source": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVBKN2l6UldkbWVoUExNbEt0MVdJc0ROeFZPXzZudU96aUFMUHJ2eURaMnBYRFMwYTE5MTN6VVdia2pkQ3dLTG5iaVhFRVlpblRBaEhuSTd3WTR0YzJQVnZTU2p0emNaMzJES0pFSUhfWGhzdlpSN2RuRlhjam9iQ1FQMkpqVWV0ZzdWdkZxdjZmX3U4WW5YcHRReHRJOWZ2WFJ1MUZvWTBCMGdnSXc?oc=5",
-        "published_at": "2026-12-18T20:26:56+00:00",
-        "score": 0.0,
-        "topics": [],
-        "direction": "Mixed / unscored",
-        "score_status": "unscored by keyword rules",
-        "in_scoring_window": true
-      },
-      {
-        "title": "U.S. Congressional Budget Office Raises Growth and Inflation Forecasts, Expects Federal Reserve to Hike to 4.5% in Q2 2027 - BigGo Finance",
-        "source": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SNlZZZzUzWm9id3M2ZGZiaVFoTktZOVZoS2Q1ZzdXd0trbHE0SEFpZXF6SXZUSjdNZm9uTHFSaHVJNGJYUG1wYXcxNUN4MnNxUk1QSG8zOXF2bkJVTDF4Zlk1eC1CMFppcDM0V1VXSmJTVmN6OGc?oc=5",
-        "published_at": "2026-12-18T20:25:00+00:00",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRWcxR3Frd0JDaWNkNEpRZmNwYTI2MGFsWUdieUhUQWNWZnVZbk4tUW1Yb2duT3hZcXNTWkRoSTNPaTB0YXFkcVotX1AzdnVPRVp0SUdrYm0tcmJCVnpnSHlVUERDQWlYQk93Y2xWbWxWejlEOTNnTkJ5TnlPX2dLYjYyblBVSzIyQWFoRTNFMnBTcmMtMENBaVA5Um04RV9Ma3R4a01n?oc=5",
+        "published_at": "2026-12-18T21:46:09+00:00",
         "score": 0.0,
         "topics": [],
         "direction": "Mixed / unscored",
